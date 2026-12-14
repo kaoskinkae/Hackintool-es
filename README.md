@@ -1,12 +1,10 @@
 # Hackintool · Spanish localization
 
-**[Ben Baker (headkaze)](https://github.com/benbaker76/Hackintool)** develops Hackintool. The official application already includes Spanish. This repository contains a proposed revision for **5.0.13**, based on [451cb8b](https://github.com/benbaker76/Hackintool/tree/451cb8ba1ef52994c4186bac7ffec768fb5deb65).
+**[Ben Baker (headkaze)](https://github.com/benbaker76/Hackintool)** develops Hackintool. The official application already includes Spanish. **[Hackintool 5.0.14](https://github.com/benbaker76/Hackintool/releases/tag/5.0.14) ships the revised Spanish translation.** No manual installation is needed.
 
-[Descargar ZIP](https://github.com/kaoskinkae/Hackintool-es/archive/refs/heads/main.zip) · [Instalación en castellano](INSTALACION.md) · [Review the file](es.lproj/Localizable.strings) · [Upstream request #262](https://github.com/benbaker76/Hackintool/issues/262)
+[Guía en castellano](INSTALACION.md) · [Maintainer’s confirmation](https://github.com/benbaker76/Hackintool/issues/262) · [Current upstream file](https://github.com/benbaker76/Hackintool/blob/master/Hackintool/es.lproj/Localizable.strings)
 
-## Review status · 13 December 2026
-
-**Submitted for review.** The request covers the revised Spanish resource and translator attribution in the README and application credits. Official inclusion of this revision is pending.
+Ben Baker merged the [translation attributed to kaoskinkae](https://github.com/benbaker76/Hackintool/commit/53a7b22) and [corrected several tooltip typos](https://github.com/benbaker76/Hackintool/commit/a7df2d4). This repository preserves the corrected 5.0.14 file. Use the current upstream file for future changes.
 
 ## What changed
 
@@ -25,10 +23,6 @@ All 820 existing Spanish keys were retained. **245 values changed** and five key
 
 - Four English tooltips cover VRAM, IGPU injection and two connector power settings.
 - The model section now includes `Maximum Windows`, also present in German and French.
-
-## Validation and testing
-
-The file passed macOS `plutil -lint`, format placeholder checks and a key comparison with the installed 5.0.13 resource. Window layout and text clipping still need visual testing. Use a duplicate of the app and replace only `Contents/Resources/es.lproj/Localizable.strings`. Keep the original credits and application intact.
 
 ## Credits
 
